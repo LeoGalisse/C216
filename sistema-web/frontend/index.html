@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TERMINAL FACULDADE v1.0 - Sistema CRUD Alunos</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Courier+Prime&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="terminal-container">
+        <div class="terminal-header">
+            <div class="terminal-title">
+                <span class="terminal-icon">█</span>
+                Terminal - sistema_faculdade.py
+            </div>
+            <div class="terminal-controls">
+                <div class="control-btn minimize"></div>
+                <div class="control-btn maximize"></div>
+                <div class="control-btn close"></div>
+            </div>
+        </div>
+
+        <div class="terminal-body" id="terminal">
+            <div class="terminal-output" id="output">
+                <div class="boot-sequence">
+                    <div class="boot-line">Microsoft Windows [Version 10.0.19045.4894]</div>
+                    <div class="boot-line">(c) Microsoft Corporation. All rights reserved.</div>
+                    <div class="boot-line"></div>
+                    <div class="boot-line">C:\Projetos\inatel\C216> python sistema_faculdade.py</div>
+                    <div class="boot-line">Loading Python CRUD System...</div>
+                    <div class="boot-line">==================================================</div>
+                    <div class="boot-line system-title">SISTEMA DE GESTÃO DE ALUNOS - FACULDADE INATEL</div>
+                    <div class="boot-line system-title">Desenvolvido em Python | Exercício Prática 1</div>
+                    <div class="boot-line">==================================================</div>
+                    <div class="boot-line"></div>
+                </div>
+            </div>
+            
+            <div class="input-line">
+                <span class="prompt" id="prompt">Menu Principal ></span>
+                <input type="text" class="terminal-input" id="terminalInput" autocomplete="off" spellcheck="false">
+                <span class="cursor">_</span>
+            </div>
+        </div>
+
+        <div class="help-panel" id="helpPanel">
+            <div class="help-header">COMANDOS DISPONÍVEIS</div>
+            <div class="help-content">
+                <div class="help-section">
+                    <div class="help-title">📚 GERENCIAMENTO DE ALUNOS:</div>
+                    <div class="help-cmd"><span class="cmd">1</span> ou <span class="cmd">cadastrar</span> - Cadastrar novo aluno</div>
+                    <div class="help-cmd"><span class="cmd">2</span> ou <span class="cmd">listar</span> - Listar todos os alunos</div>
+                    <div class="help-cmd"><span class="cmd">3</span> ou <span class="cmd">atualizar</span> - Atualizar dados de um aluno</div>
+                    <div class="help-cmd"><span class="cmd">4</span> ou <span class="cmd">remover</span> - Remover um aluno</div>
+                </div>
+                <div class="help-section">
+                    <div class="help-title">🔧 SISTEMA:</div>
+                    <div class="help-cmd"><span class="cmd">help</span> - Mostrar esta ajuda</div>
+                    <div class="help-cmd"><span class="cmd">clear</span> - Limpar terminal</div>
+                    <div class="help-cmd"><span class="cmd">menu</span> - Voltar ao menu principal</div>
+                    <div class="help-cmd"><span class="cmd">5</span> ou <span class="cmd">sair</span> - Sair do programa</div>
+                </div>
+                <div class="help-section">
+                    <div class="help-title">📋 CURSOS DISPONÍVEIS:</div>
+                    <div class="help-cmd"><span class="course">GES</span> - Engenharia de Software</div>
+                    <div class="help-cmd"><span class="course">GEC</span> - Engenharia da Computação</div>
+                    <div class="help-cmd"><span class="course">GEA</span> - Engenharia de Automação</div>
+                    <div class="help-cmd"><span class="course">GEE</span> - Engenharia Elétrica</div>
+                    <div class="help-cmd"><span class="course">GEM</span> - Engenharia Mecânica</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
